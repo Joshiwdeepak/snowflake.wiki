@@ -1,8 +1,6 @@
-## Data Modelling 
-
 This process helps in logically defining the business questions and is key for build a good analytics data platform. One has to keep a good insight into granularity of the data and how various tables could be joined to answer business problems. Unlike OLTP data models, analytics models are denormalized for read only like of queries but still follow relational constructs. A poorly designed data model could impact in enforcing data integrity rules and also impact performance.  
 
-
+## Data types 
 
 1. **Snowflake is a ANSI SQL compliant relational database platform and data modeling is very important. For analytic use cases, either Star schema or Snowflake schema normalized structure is preferred** Please remember the following while creating structures on Snowflake or any relational database 
    * All columns that have metrics should be numeric so data can be summarized. 
