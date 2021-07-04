@@ -1,0 +1,1 @@
+Many functions are available to transform the data. Java and SQL functions can be created to extend the user defined function library 
